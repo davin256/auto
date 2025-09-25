@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "921445823115",
+    "project_id": "auto-swift-001",
+    "storage_bucket": "auto-swift-001.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:921445823115:android:10db752e177d8f1c7d1a8e",
+        "android_client_info": {
+          "package_name": "com.autoswift.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoS7fel7xwnhsINKg6TB-nOvEcy8rsChc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
